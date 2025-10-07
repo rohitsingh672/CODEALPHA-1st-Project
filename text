@@ -1,0 +1,11 @@
+car-price-prediction/
+│
+├── data_loader.py
+├── data_preprocessor.py
+├── feature_engineer.py
+├── model_trainer.py
+├── model_evaluator.py
+├── price_predictor.py
+├── main.py
+├── requirements.txt
+└── output/ (auto-created)
